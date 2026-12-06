@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "GxSHkg1bdXY=",
+  "dgSpecHash": "mJsDqBzKQTo=",
   "success": true,
-  "projectFilePath": "C:\\Users\\gstng\\Downloads\\C#\\WebApplication1\\WebApplication1\\CodeMentorAI.csproj",
+  "projectFilePath": "C:\\CodeMentorAI\\server\\CodeMentorAI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\gstng\\.nuget\\packages\\asp.versioning.abstractions\\10.2.1\\asp.versioning.abstractions.10.2.1.nupkg.sha512",
     "C:\\Users\\gstng\\.nuget\\packages\\asp.versioning.http\\10.2.1\\asp.versioning.http.10.2.1.nupkg.sha512",
