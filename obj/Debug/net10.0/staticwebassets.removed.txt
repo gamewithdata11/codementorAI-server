@@ -1,9 +1,0 @@
-C:\CodeMentorAI\server\wwwroot\verify-email.js
-C:\CodeMentorAI\server\wwwroot\verify-email.html
-C:\CodeMentorAI\server\wwwroot\Style.css
-C:\CodeMentorAI\server\wwwroot\script.js
-C:\CodeMentorAI\server\wwwroot\reset-password.js
-C:\CodeMentorAI\server\wwwroot\reset-password.html
-C:\CodeMentorAI\server\wwwroot\login.html
-C:\CodeMentorAI\server\wwwroot\index.html
-C:\CodeMentorAI\server\wwwroot\auth.js
